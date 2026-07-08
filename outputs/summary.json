@@ -1,0 +1,72 @@
+{
+  "project": "ALPHA OS Core v1.0",
+  "test": "NVIDIA 2020-2024",
+  "final_year": {
+    "year": 2024,
+    "company_score": 97.3,
+    "company_class": "Infrastructure Platform",
+    "business_quality": 97.3,
+    "moat": 100.0,
+    "financial_strength": 99.3,
+    "growth_visibility": 100.0,
+    "valuation": 55.0,
+    "forecast_revenue_growth_low": 38.2,
+    "forecast_revenue_growth_high": 51.7,
+    "forecast_eps_growth_low": 51.7,
+    "forecast_eps_growth_high": 117.5,
+    "bear_return": "-20% to 0%",
+    "base_return": "33.8% to 45%",
+    "bull_return": "74.0% to 87%",
+    "breakout_probability": 0.4,
+    "action": "HOLD",
+    "recommended_weight": 12.0
+  },
+  "errors": [
+    {
+      "year": 2020,
+      "actual_available": true,
+      "forecast_low": 18.2,
+      "forecast_high": 24.7,
+      "actual_growth": 61.0,
+      "error_pp": 36.3,
+      "positive_bull_breach": true,
+      "error_note": "Actual revenue growth exceeded forecast high by more than 50%; possible breakout."
+    },
+    {
+      "year": 2021,
+      "actual_available": true,
+      "forecast_low": 34.5,
+      "forecast_high": 46.6,
+      "actual_growth": 0.0,
+      "error_pp": -46.6,
+      "positive_bull_breach": false,
+      "error_note": "Actual revenue growth below forecast low."
+    },
+    {
+      "year": 2022,
+      "actual_available": true,
+      "forecast_low": 23.8,
+      "forecast_high": 32.2,
+      "actual_growth": 126.0,
+      "error_pp": 93.8,
+      "positive_bull_breach": true,
+      "error_note": "Actual revenue growth exceeded forecast high by more than 50%; possible breakout."
+    },
+    {
+      "year": 2023,
+      "actual_available": true,
+      "forecast_low": 38.2,
+      "forecast_high": 51.7,
+      "actual_growth": 114.0,
+      "error_pp": 62.3,
+      "positive_bull_breach": true,
+      "error_note": "Actual revenue growth exceeded forecast high by more than 50%; possible breakout."
+    },
+    {
+      "year": 2024,
+      "actual_available": false,
+      "positive_bull_breach": false,
+      "error_note": "No actual data available"
+    }
+  ]
+}

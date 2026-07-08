@@ -1,0 +1,6 @@
+company,ticker,year,revenue_growth,data_center_growth,eps_growth,gross_margin,moat,management,financial_strength,valuation,class_confidence,breakout_probability,current_weight,tam_score,innovation_score,risk_penalty
+NVIDIA,NVDA,2020,39,80,50,65.1,97,98,95,74,35,0.10,8,88,95,12
+NVIDIA,NVDA,2021,61,58,123,64.9,98,98,97,72,55,0.15,10,91,96,10
+NVIDIA,NVDA,2022,0,41,-55,56.9,98,98,94,78,68,0.20,11,93,96,18
+NVIDIA,NVDA,2023,126,217,586,72.7,100,99,100,58,82,0.30,12,100,100,15
+NVIDIA,NVDA,2024,114,142,147,75.0,100,99,100,55,92,0.35,12,100,100,16

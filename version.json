@@ -1,0 +1,19 @@
+{
+  "app_name": "ALPHA OS",
+  "version": "1.0.0",
+  "build": "2026.07.08.010-clean",
+  "environment": "Railway Production",
+  "core_engine": "1.0",
+  "company_engine": "1.0",
+  "classification_engine": "1.0",
+  "forecast_engine": "1.0",
+  "recommendation_engine": "1.0",
+  "learning_engine": "1.0",
+  "release_notes": [
+    "Clean rebuilt project with synchronized modules",
+    "CompanyEngine.evaluate() included and tested",
+    "Company Passport v1 included",
+    "Railway deployment config included",
+    "NVIDIA historical validation dataset included"
+  ]
+}
